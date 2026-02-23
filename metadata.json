@@ -1,0 +1,8 @@
+{
+  "name": "MAIKID - Parent Support Platform",
+  "description": "A comprehensive platform for parents to find verified services, join local communities, and trade kids' items safely.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
